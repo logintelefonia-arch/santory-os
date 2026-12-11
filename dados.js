@@ -26,7 +26,7 @@ window.OS_DATA = [
 ],
   "valor": "130,00",
   "whatsappTecnico": "5562920060324"
-}
+},
   {
   "id": "OS-000",
   "cliente": "TESTE 01",
