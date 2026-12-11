@@ -27,5 +27,23 @@ window.OS_DATA = [
   "valor": "130,00",
   "whatsappTecnico": "5562920060324"
 }
+  {
+  "id": "OS-000",
+  "cliente": "TESTE 01",
+  "equipamento": "Computador Desktop",
+  "dataEntrada": "11/12/2026",
+  "previsao": "12/12/2026",
+  "defeitoRelatado": "TESTE 01",
+  "statusAtual": 1,
+  "laudo": "TESTE 01",
+  "historico": [
+    {
+      "data": "11/12/2026 17:30",
+      "texto": "TESTE 01"
+    }
+  ],
+  "valor": "Em orçamento",
+  "whatsappTecnico": "5562920060324"
+}
   
 ];
