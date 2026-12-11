@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e293b">
+  <meta name="description" content="Acompanhamento de Ordem de Serviço - Santory Tecnologia">
+  <title>Acompanhar Ordem de Serviço | Santory Tecnologia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="dados.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Santory Tecnologia - início">
+      <span class="brand-mark">S</span>
+      <span><strong>SANTORY</strong><small>TECNOLOGIA</small></span>
+    </a>
+    <span class="top-label">ACOMPANHAMENTO DE OS</span>
+  </header>
+
+  <main class="container">
+    <section id="search-view" class="panel search-panel" hidden>
+      <div class="eyebrow">CENTRAL DE ATENDIMENTO</div>
+      <h1>Acompanhe seu equipamento</h1>
+      <p class="muted">Informe o código da sua Ordem de Serviço para consultar o andamento da manutenção.</p>
+      <form id="search-form" class="search-form">
+        <label for="os-code">Código da OS</label>
+        <div class="search-row">
+          <input id="os-code" name="id" placeholder="Ex.: OS-101" autocomplete="off" required>
+          <button class="btn btn-primary" type="submit">Consultar</button>
+        </div>
+      </form>
+      <div class="security-note"><span class="lock">▣</span><span><strong>Consulta exclusiva</strong><br>Este link e código são destinados ao acompanhamento da sua ordem de serviço. Não compartilhe com terceiros.</span></div>
+      <a class="tech-link" href="admin.html">Área do Técnico / Gerador <span>→</span></a>
+    </section>
+
+    <section id="result-view" hidden>
+      <div class="page-heading">
+        <div><div class="eyebrow">ACOMPANHAMENTO</div><h1>Ordem de Serviço</h1></div>
+        <a class="back-link" href="./">← Nova consulta</a>
+      </div>
+      <div id="os-content"></div>
+    </section>
+
+    <section id="not-found" class="panel empty-state" hidden>
+      <div class="empty-icon">?</div>
+      <h1>OS não encontrada</h1>
+      <p class="muted">Não localizamos uma ordem de serviço com esse código. Confira se digitou corretamente ou fale com o técnico.</p>
+      <a class="btn btn-primary" href="./">Tentar novamente</a>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Santory Tecnologia · Assistência técnica especializada</footer>
+</body>
+</html>

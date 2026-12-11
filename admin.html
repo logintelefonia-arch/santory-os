@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e293b">
+  <title>Gerador de OS | Santory Tecnologia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="dados.js"></script>
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">S</span><span><strong>SANTORY</strong><small>TECNOLOGIA</small></span></a>
+    <span class="top-label">ÁREA DO TÉCNICO</span>
+  </header>
+  <main class="container admin-wrap">
+    <div class="page-heading"><div><div class="eyebrow">FERRAMENTA DO TÉCNICO</div><h1>Gerador de Ordem de Serviço</h1></div><a class="back-link" href="./">← Ver consulta</a></div>
+    <div class="alert"><strong>Importante sobre segurança:</strong> esta página é estática e não possui autenticação real. Qualquer pessoa que conheça o endereço pode abrir o gerador. Os dados publicados em <code>dados.js</code> são públicos. Não inclua CPF, endereço, senhas ou informações sensíveis.</div>
+    <p class="muted admin-intro">Preencha os dados abaixo. O sistema monta o registro para copiar no arquivo <strong>dados.js</strong> do GitHub e prepara o link e a mensagem para o cliente.</p>
+    <form id="os-form" class="card">
+      <div class="admin-grid">
+        <div class="field"><label for="id">Código da OS</label><input id="id" placeholder="Automático se deixar vazio" autocomplete="off"></div>
+        <div class="field"><label for="cliente">Nome do cliente *</label><input id="cliente" required placeholder="Nome do cliente"></div>
+        <div class="field full"><label for="equipamento">Equipamento *</label><input id="equipamento" required placeholder="Ex.: PC Ryzen 5 / Notebook Dell"></div>
+        <div class="field"><label for="dataEntrada">Data de entrada</label><input id="dataEntrada" placeholder="Ex.: 11/12/2026"></div>
+        <div class="field"><label for="previsao">Previsão de entrega</label><input id="previsao" placeholder="Ex.: 15/12/2026 ou A definir"></div>
+        <div class="field full"><label for="defeitoRelatado">Defeito relatado *</label><textarea id="defeitoRelatado" required placeholder="Descreva o problema informado pelo cliente"></textarea></div>
+        <div class="field"><label for="statusAtual">Status atual *</label><select id="statusAtual" required><option value="1">1 - Recebido / Na Fila</option><option value="2">2 - Em Análise / Diagnóstico</option><option value="3">3 - Aguardando Aprovação</option><option value="4">4 - Em Manutenção / Reparo</option><option value="5">5 - Testes Finais</option><option value="6">6 - Pronto para Retirada</option></select></div>
+        <div class="field"><label for="valor">Valor / orçamento</label><input id="valor" placeholder="Ex.: R$ 150,00 ou Em orçamento" value="Em orçamento"></div>
+        <div class="field full"><label for="laudo">Laudo / observações técnicas</label><textarea id="laudo" placeholder="Observações que serão exibidas ao cliente"></textarea></div>
+        <div class="field full"><label for="historicoTexto">Atualização inicial do histórico</label><textarea id="historicoTexto" placeholder="Ex.: Equipamento recebido e registrado na bancada."></textarea></div>
+        <div class="field"><label for="whatsappTecnico">WhatsApp do técnico (com DDD)</label><input id="whatsappTecnico" inputmode="numeric" value="5562920060324" placeholder="5562920060324"></div>
+      </div>
+      <div class="admin-actions"><button class="btn btn-primary" type="submit">Gerar código e link</button><button class="btn btn-secondary" type="reset">Limpar formulário</button></div>
+    </form>
+
+    <section id="output" class="card output" hidden>
+      <div class="section-title"><span class="section-icon">✓</span><h2>Registro gerado</h2></div>
+      <p class="small-note">Copie o objeto abaixo e adicione dentro do array <code>window.OS_DATA</code> em <code>dados.js</code>. Se já houver registros, coloque uma vírgula após o registro anterior. Depois faça Commit no GitHub.</p>
+      <div class="copy-row"><strong class="detail-label">CÓDIGO PARA dados.js</strong><button type="button" class="btn btn-secondary" id="copy-code">Copiar código</button></div>
+      <textarea id="code-output" readonly spellcheck="false"></textarea>
+      <div class="copy-row"><strong class="detail-label">LINK DIRETO DO CLIENTE</strong><button type="button" class="btn btn-secondary" id="copy-link">Copiar link</button></div>
+      <textarea id="link-output" class="link-output" readonly></textarea>
+      <div class="copy-row"><strong class="detail-label">MENSAGEM PARA WHATSAPP</strong><button type="button" class="btn btn-green" id="copy-message">Copiar mensagem</button></div>
+      <textarea id="message-output" class="link-output" readonly></textarea>
+      <p class="small-note">Atenção: o link só exibirá a nova OS depois que você adicionar o código em <code>dados.js</code> e o GitHub Pages publicar a atualização.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Santory Tecnologia · Ferramenta local de geração</footer>
+</body>
+</html>
