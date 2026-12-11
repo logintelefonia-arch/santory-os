@@ -6,5 +6,22 @@
 */
 window.OS_DATA = [
 {
-
+  "id": "OS-357015",
+  "cliente": "Touti Conect",
+  "equipamento": "Computador Desktop",
+  "dataEntrada": "11/12/2026",
+  "previsao": "12/12/2026",
+  "defeitoRelatado": "Relatos de que a máquina estava ligando, porém não apresentava vídeo nem comando dos periféricos.",
+  "statusAtual": 4,
+  "laudo": "Computador apresentando mal contato em conectores eletrônicos e memória RAM, evidências de acúmulo de poeira e plumas na região.",
+  "historico": [
+    {
+      "data": "11/12/2026 14:13",
+      "texto": "Equipamento em limpeza e manutenção preventiva."
+    }
+  ],
+  "valor": "130,00",
+  "whatsappTecnico": "5562920060324"
+}
+  
 ];
