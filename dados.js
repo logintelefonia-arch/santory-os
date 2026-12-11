@@ -18,6 +18,8 @@ window.OS_DATA = [
     {
       "data": "11/12/2026 14:13",
       "texto": "Equipamento em limpeza e manutenção preventiva."
+       "data": "11/12/2026 17:17",
+      "texto": "Todas as peças devidamente higienizadas, aguardando montagem."
     }
   ],
   "valor": "130,00",
