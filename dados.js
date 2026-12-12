@@ -39,6 +39,10 @@ window.OS_DATA = [
     "data": "12/12/2026 09:19",
     "texto": "Finalizado."
   },
+     {
+    "data": "12/12/2026 11:22",
+    "texto": "Computador entregue no local do cliente. Realizamos a conexão em outra tomada e mantivemos o teclado e o mouse em funcionamento por mais de 10 minutos, sem apresentar falhas. Também realizamos testes de digitação e funcionamento do teclado junto ao cliente, que acompanhou e confirmou o funcionamento correto dos periféricos."
+  },
 ],
   "valor": "130,00",
   "whatsappTecnico": "5562920060324"
