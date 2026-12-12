@@ -12,7 +12,7 @@ window.OS_DATA = [
   "dataEntrada": "11/12/2026",
   "previsao": "12/12/2026",
   "defeitoRelatado": "Relatos de que a máquina estava ligando, porém não apresentava vídeo nem comando dos periféricos.",
-  "statusAtual": 4,
+  "statusAtual": 6,
   "laudo": "Computador apresentando mal contato em conectores eletrônicos e memória RAM, evidências de acúmulo de poeira e plumas na região.",
  "historico": [
   {
@@ -26,6 +26,18 @@ window.OS_DATA = [
    {
     "data": "11/12/2026 18:26",
     "texto": "Foram realizados testes no local do cliente utilizando uma estação de energia, com o desligamento completo dos periféricos. O computador retornou para assistência, pois não havia uma tomada disponível para realizar os testes exclusivamente com o equipamento."
+  },
+   {
+    "data": "12/12/2026 07:26",
+    "texto": "Com o computador conectado diretamente a uma tomada, verificamos no Gerenciador de Dispositivos que estava habilitada a opção “O computador pode desligar este dispositivo para economizar energia”."
+  },
+    {
+    "data": "12/12/2026 09:16",
+    "texto": "Com o computador conectado diretamente a uma tomada, acessamos as configurações avançadas do plano de energia e desabilitamos a opção de suspensão seletiva de USB, evitando que o sistema suspenda os dispositivos USB para economia de energia."
+  },
+   {
+    "data": "12/12/2026 09:19",
+    "texto": "Finalizado."
   },
 ],
   "valor": "130,00",
