@@ -12,7 +12,7 @@ window.OS_DATA = [
   "dataEntrada": "11/12/2026",
   "previsao": "12/12/2026",
   "defeitoRelatado": "Relatos de que a máquina estava ligando, porém não apresentava vídeo nem comando dos periféricos.",
-  "statusAtual": 6,
+  "statusAtual": 4,
   "laudo": "Computador apresentando mal contato em conectores eletrônicos e memória RAM, evidências de acúmulo de poeira e plumas na região.",
  "historico": [
   {
@@ -22,7 +22,11 @@ window.OS_DATA = [
   {
     "data": "11/12/2026 17:17",
     "texto": "Todas as peças devidamente higienizadas, aguardando montagem."
-  }
+  },  
+   {
+    "data": "11/12/2026 18:26",
+    "texto": "Foram realizados testes no local do cliente utilizando uma estação de energia, com o desligamento completo dos periféricos. O computador retornou para assistência, pois não havia uma tomada disponível para realizar os testes exclusivamente com o equipamento."
+  },
 ],
   "valor": "130,00",
   "whatsappTecnico": "5562920060324"
