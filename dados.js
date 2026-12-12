@@ -12,7 +12,7 @@ window.OS_DATA = [
   "dataEntrada": "11/12/2026",
   "previsao": "12/12/2026",
   "defeitoRelatado": "Relatos de que a máquina estava ligando, porém não apresentava vídeo nem comando dos periféricos.",
-  "statusAtual": 6,
+  "statusAtual": 7,
   "laudo": "Computador apresentando mal contato em conectores eletrônicos e memória RAM, evidências de acúmulo de poeira e plumas na região.",
  "historico": [
   {
