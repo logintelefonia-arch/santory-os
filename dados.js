@@ -64,6 +64,11 @@ window.OS_DATA = [
     {
       "data": "14/12/2026 17:18",
       "texto": "Peça liberada, aguardando retirada."
+    
+    },
+    {
+      "data": "14/12/2026 18:15",
+      "texto": "Em rota de entrega/montagem"
     }
   ],
   "valor": "115,00",
