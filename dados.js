@@ -56,8 +56,17 @@ window.OS_DATA = [
   "defeitoRelatado": "-",
   "statusAtual": 1,
   "laudo": "",
-  "historico": [],
-  "valor": "115",
+"historico": [
+    {
+      "data": "14/12/2026 17:12",
+      "texto": "Pagamento antecipado: R$ 65,00, faltando somente R$ 50,00."
+    },
+    {
+      "data": "14/12/2026 17:18",
+      "texto": "Peça liberada, aguardando retirada."
+    }
+  ],
+  "valor": "115,00",
   "whatsappTecnico": "5562920060324"
 },
   {
