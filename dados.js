@@ -54,7 +54,7 @@ window.OS_DATA = [
   "dataEntrada": "14/12/2026",
   "previsao": "14/12/2026",
   "defeitoRelatado": "-",
-  "statusAtual": 1,
+  "statusAtual": 6,
   "laudo": "",
 "historico": [
     {
