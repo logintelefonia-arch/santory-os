@@ -46,7 +46,20 @@ window.OS_DATA = [
 ],
   "valor": "130,00",
   "whatsappTecnico": "5562920060324"
-},
+}, 
+  {
+  "id": "OS-380314",
+  "cliente": "Marcelo",
+  "equipamento": "Kit Fan Com 3 Unidades Gamer Ninja Fuuton",
+  "dataEntrada": "14/12/2026",
+  "previsao": "14/12/2026",
+  "defeitoRelatado": "-",
+  "statusAtual": 1,
+  "laudo": "",
+  "historico": [],
+  "valor": "115",
+  "whatsappTecnico": "5562920060324"
+}
   {
   "id": "OS-000",
   "cliente": "TESTE 01",
