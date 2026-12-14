@@ -59,7 +59,7 @@ window.OS_DATA = [
   "historico": [],
   "valor": "115",
   "whatsappTecnico": "5562920060324"
-}
+},
   {
   "id": "OS-000",
   "cliente": "TESTE 01",
