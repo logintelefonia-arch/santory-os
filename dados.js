@@ -96,6 +96,15 @@ window.OS_DATA = [
       "data": "15/12/2026 13:25",
       "texto": "Recomenda-se a limpeza interna do computador."
     },
+      },
+  {
+      "data": "15/12/2026 14:00",
+      "texto": "Placa de vídeo GTX 1660 SUPER em análise técnica."
+    },
+ {
+      "data": "15/12/2026 14:15",
+      "texto": "Durante os testes, identificamos que as ventoinhas iniciam a rotação e param em seguida. Estamos realizando verificações para identificar a possível causa do comportamento e avaliar as condições de funcionamento da placa."
+    },
    ],
   
   "valor": "Em orçamento",
