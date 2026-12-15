@@ -105,7 +105,7 @@ window.OS_DATA = [
       "texto": "Durante os testes, identificamos que as ventoinhas iniciam a rotação e param em seguida. Estamos realizando verificações para identificar a possível causa do comportamento e avaliar as condições de funcionamento da placa."
     },
  {
-      "data": "15/12/2026 14:15",
+      "data": "15/12/2026 19:30",
       "texto": "Aguardando Aprovação"
     },
    ],
