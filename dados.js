@@ -75,6 +75,19 @@ window.OS_DATA = [
   "whatsappTecnico": "5562920060324"
 },
   {
+  "id": "OS-616575",
+  "cliente": "Adega",
+  "equipamento": "Manutenção CPU + GPU",
+  "dataEntrada": "15/12/2026",
+  "previsao": "A definir",
+  "defeitoRelatado": "Computador aparentemente com erro na inicialização\n- não consta vídeo. Placa de vídeo GPU liga, gira alguns segundos e para \n- Computador em gabinete aberto.",
+  "statusAtual": 2,
+  "laudo": "Computador em verificação.",
+  "historico": [],
+  "valor": "Em orçamento",
+  "whatsappTecnico": "5562920060324"
+},
+  {
   "id": "OS-000",
   "cliente": "TESTE 01",
   "equipamento": "Computador Desktop",
