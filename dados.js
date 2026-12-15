@@ -88,6 +88,14 @@ window.OS_DATA = [
       "data": "15/12/2026 11:47",
       "texto": "O equipamento foi retirado no local."
     },
+      {
+      "data": "15/12/2026 13:20",
+      "texto": "Durante a inspeção inicial, identificamos acúmulo excessivo de poeira no slot da memória RAM. O equipamento não apresentava sinal de vídeo na inicialização. Realizamos a remoção da memória RAM e o procedimento de limpeza e reposicionamento do módulo. Após o procedimento, o computador voltou a apresentar imagem normalmente."
+    },
+  {
+      "data": "15/12/2026 13:25",
+      "texto": "Recomenda-se a limpeza interna do computador."
+    },
    ],
   
   "valor": "Em orçamento",
