@@ -81,7 +81,7 @@ window.OS_DATA = [
   "dataEntrada": "15/12/2026",
   "previsao": "A definir",
   "defeitoRelatado": "Computador aparentemente com erro na inicialização\n- não consta vídeo. Placa de vídeo GPU liga, gira alguns segundos e para \n- Computador em gabinete aberto.",
-  "statusAtual": 2,
+  "statusAtual": 3,
   "laudo": "Computador em verificação.",
 "historico": [
     {
@@ -104,9 +104,13 @@ window.OS_DATA = [
       "data": "15/12/2026 14:15",
       "texto": "Durante os testes, identificamos que as ventoinhas iniciam a rotação e param em seguida. Estamos realizando verificações para identificar a possível causa do comportamento e avaliar as condições de funcionamento da placa."
     },
+ {
+      "data": "15/12/2026 14:15",
+      "texto": "Aguardando Aprovação"
+    },
    ],
   
-  "valor": "Em orçamento",
+  "valor": "195,00",
   "whatsappTecnico": "5562920060324"
 },
   {
