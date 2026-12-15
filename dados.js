@@ -83,7 +83,13 @@ window.OS_DATA = [
   "defeitoRelatado": "Computador aparentemente com erro na inicialização\n- não consta vídeo. Placa de vídeo GPU liga, gira alguns segundos e para \n- Computador em gabinete aberto.",
   "statusAtual": 2,
   "laudo": "Computador em verificação.",
-  "historico": [],
+"historico": [
+    {
+      "data": "15/12/2026 11:47",
+      "texto": "O equipamento foi retirado no local."
+    },
+   ],
+  
   "valor": "Em orçamento",
   "whatsappTecnico": "5562920060324"
 },
