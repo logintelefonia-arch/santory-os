@@ -96,7 +96,6 @@ window.OS_DATA = [
       "data": "15/12/2026 13:25",
       "texto": "Recomenda-se a limpeza interna do computador."
     },
-      },
   {
       "data": "15/12/2026 14:00",
       "texto": "Placa de vídeo GTX 1660 SUPER em análise técnica."
