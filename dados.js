@@ -81,7 +81,7 @@ window.OS_DATA = [
   "dataEntrada": "15/12/2026",
   "previsao": "A definir",
   "defeitoRelatado": "Computador aparentemente com erro na inicialização\n- não consta vídeo. Placa de vídeo GPU liga, gira alguns segundos e para \n- Computador em gabinete aberto.",
-  "statusAtual": 3,
+  "statusAtual": 6,
   "laudo": "Computador em verificação.",
 "historico": [
     {
@@ -107,6 +107,54 @@ window.OS_DATA = [
  {
       "data": "15/12/2026 19:30",
       "texto": "Aguardando Aprovação"
+    },
+   {
+      "data": "15/12/2026 20:34",
+      "texto": "Serviço aprovado pelo cliente."
+    },
+ {
+      "data": "15/12/2026 20:00",
+      "texto": "Serviço em execução – Limpeza e manutenção preventiva
+
+Computador totalmente desmontado para realização da limpeza interna detalhada dos componentes: placa-mãe, memórias RAM, fonte de alimentação, gabinete e SSD.
+
+Realizada a substituição da pasta térmica do processador e da bateria da BIOS (CMOS).
+
+Recomendações técnicas:
+- Recomenda-se a substituição da pasta térmica a cada 6 meses, conforme uso e condições de temperatura.
+- Realizar manutenção preventiva periódica para evitar o acúmulo de poeira e preservar o bom funcionamento dos componentes."
+    },
+{
+      "data": "15/12/2026 21:12",
+      "texto": "Manutenção preventiva – Placa de vídeo (GPU)
+
+Realizada a desmontagem da placa de vídeo para limpeza interna detalhada, remoção de resíduos e poeira acumulada, substituição da pasta térmica e limpeza dos componentes internos.
+
+Recomenda-se acompanhar as temperaturas e realizar manutenção preventiva periódica para preservar o desempenho e a vida útil do componente."
+    },
+{
+      "data": "15/12/2026 22:34",
+      "texto": "Computador montado e testado, com todos os drivers instalados e configurados.
+
+Atenção: Favor utilizar somente a conta de usuário administrativo, pois a conta de convidado não possui suporte aos drivers específicos instalados."
+    },
+{
+      "data": "15/12/2026 07:32",
+      "texto": "1. Abra o MSI Afterburner.
+2. Localize a opção FAN SPEED (%).
+3. Desmarque a opção A- AUTO.
+4. Ajuste a porcentagem desejada.
+5. Clique em Apply (✓) para aplicar.
+- 30%: rotação baixa.
+- 50%: rotação intermediária.
+- 70%: rotação alta.
+- 100%: rotação máxima."
+    },
+ {
+      "data": "15/12/2026 08:00",
+      "texto": "Computador testado, com os ventiladores funcionando corretamente. Todos os testes realizados com sucesso, equipamento 100% operacional.
+
+Atenção: Utilizar somente o login administrativo (ADM)."
     },
    ],
   
