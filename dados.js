@@ -155,7 +155,7 @@ Atenção: Favor utilizar somente a conta de usuário administrativo, pois a con
       "texto": "Computador testado, com os ventiladores funcionando corretamente. Todos os testes realizados com sucesso, equipamento 100% operacional.
 
 Atenção: Utilizar somente o login administrativo (ADM)."
-    },
+    }
    ],
   
   "valor": "195,00",
