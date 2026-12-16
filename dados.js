@@ -139,7 +139,7 @@ Recomenda-se acompanhar as temperaturas e realizar manutenção preventiva peri�
 Atenção: Favor utilizar somente a conta de usuário administrativo, pois a conta de convidado não possui suporte aos drivers específicos instalados."
     },
 {
-      "data": "15/12/2026 07:32",
+      "data": "16/12/2026 07:32",
       "texto": "1. Abra o MSI Afterburner.
 2. Localize a opção FAN SPEED (%).
 3. Desmarque a opção A- AUTO.
@@ -151,7 +151,7 @@ Atenção: Favor utilizar somente a conta de usuário administrativo, pois a con
 - 100%: rotação máxima."
     },
  {
-      "data": "15/12/2026 08:00",
+      "data": "16/12/2026 08:00",
       "texto": "Computador testado, com os ventiladores funcionando corretamente. Todos os testes realizados com sucesso, equipamento 100% operacional.
 
 Atenção: Utilizar somente o login administrativo (ADM)."
